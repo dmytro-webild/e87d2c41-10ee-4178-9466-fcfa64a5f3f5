@@ -1,0 +1,11 @@
+src/components/Layout.tsx
+src/components/SiteLogo.tsx
+src/components/navbars/NavbarCrossMenu.tsx
+src/components/sections/about/AboutBlurStatementVideo.tsx
+src/components/sections/contact/ContactArchWindow.tsx
+src/components/sections/features/ServicesStackCards.tsx
+src/components/sections/footer/FooterNewsletterReveal.tsx
+src/components/sections/hero/HeroArchWordmark.tsx
+src/components/sections/pricing/PricingPastelPlans.tsx
+src/components/sections/product/ProductShopDoorway.tsx
+src/pages/HomePage.tsx
