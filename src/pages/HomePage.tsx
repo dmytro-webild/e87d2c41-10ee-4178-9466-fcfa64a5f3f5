@@ -29,13 +29,13 @@ export default function HomePage() {
 
       <div id="product-shop-niche" data-webild-section="ProductShopNiche" data-webild-section-id="ProductShopNiche-1" data-section="product-shop-niche">
         <ProductShopNiche
-          buyText="اسأل عن السعر"
+          buyText="اطلب الآن"
           soldOutText="نفذت الكمية"
           title="أقسام المتجر"
           items={[
             {
               name: "قمصان",
-              price: "حسب القطعة",
+              price: "95 د.ل",
               description: "تشكيلة قمصان عصرية للاستخدام اليومي والمناسبات.",
               imageSrc: "https://img.b2bpic.net/free-photo/still-life-with-classic-shirts-hanger_23-2150828579.jpg",
               imageAlt: "Still life with classic shirts on hanger",
@@ -43,7 +43,7 @@ export default function HomePage() {
             },
             {
               name: "بناطيل",
-              price: "حسب القطعة",
+              price: "110 د.ل",
               description: "قصّات مريحة وعملية تناسب مختلف الإطلالات.",
               imageSrc: "https://img.b2bpic.net/free-photo/light-brown-beige-pants-hangers_52683-135674.jpg",
               imageAlt: "Light brown beige pants on hangers",
@@ -51,7 +51,7 @@ export default function HomePage() {
             },
             {
               name: "فساتين",
-              price: "حسب القطعة",
+              price: "185 د.ل",
               description: "تصاميم أنيقة بخامات عالية الجودة.",
               imageSrc: "https://img.b2bpic.net/free-photo/fast-fashion-vs-slow-sustainable-fashion_23-2149133991.jpg",
               imageAlt: "Fast fashion vs slow-sustainable fashion",
@@ -59,7 +59,7 @@ export default function HomePage() {
             },
             {
               name: "أحذية",
-              price: "حسب القطعة",
+              price: "140 د.ل",
               description: "خيارات مريحة وعصرية تكمل إطلالتك.",
               imageSrc: "https://img.b2bpic.net/free-photo/elegant-leather-penny-loafers-wooden-cube_23-2152020351.jpg",
               imageAlt: "Elegant leather penny loafers on a wooden cube",
@@ -67,7 +67,7 @@ export default function HomePage() {
             },
             {
               name: "إكسسوارات",
-              price: "حسب القطعة",
+              price: "45 د.ل",
               description: "تفاصيل بسيطة تضيف لمسة مميزة لمظهرك.",
               imageSrc: "https://img.b2bpic.net/free-photo/still-life-with-women-s-bracelets-cup-tea-wicker-stand-candle-warm-sweater-autumn-comfort-concept-top-view_169016-9785.jpg",
               imageAlt: "Still life with women's bracelets, a cup of tea on a wicker stand, a candle and a warm sweater, autumn comfort concept top view",
@@ -75,7 +75,7 @@ export default function HomePage() {
             },
             {
               name: "ملابس أطفال",
-              price: "حسب القطعة",
+              price: "75 د.ل",
               description: "قطع مريحة وعملية مناسبة للحركة اليومية.",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-cute-baby-clothes-arrangement_23-2149072951.jpg",
               imageAlt: "Top view cute baby clothes arrangement",
@@ -83,7 +83,7 @@ export default function HomePage() {
             },
             {
               name: "ملابس رجالية",
-              price: "حسب القطعة",
+              price: "120 د.ل",
               description: "أزياء رجالية بتصاميم نظيفة وعصرية.",
               imageSrc: "https://img.b2bpic.net/free-photo/still-life-with-classic-shirts_23-2150828605.jpg",
               imageAlt: "Still life with classic shirts",
