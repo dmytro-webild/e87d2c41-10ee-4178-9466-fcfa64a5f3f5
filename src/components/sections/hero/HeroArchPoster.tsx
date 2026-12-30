@@ -29,6 +29,8 @@ const archAt = (W: number, top: number, width: number) => {
   return `inset(${top}px ${side}px 0px ${side}px round ${r}px ${r}px 0px 0px)`;
 };
 
+const hasRtl = (text: string) => /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/.test(text);
+
 const FlowerMark = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 40 40" aria-hidden="true" className={className}>
     {[0, 22.5, 45, 67.5, 90, 112.5, 135, 157.5].map((deg) => (
@@ -102,17 +104,28 @@ const HeroArchPoster = ({
   };
 
   const letters = (text: string, from: number, step: number) =>
-    Array.from(text).map((ch, i) => (
+    hasRtl(text) ? (
       <motion.div
-        key={i}
         className="inline-block whitespace-pre"
         initial={{ y: "105%" }}
         animate={{ y: "0%" }}
-        transition={{ duration: 0.6, ease: EASE_OUT, delay: introDelay + from + i * step }}
+        transition={{ duration: 0.6, ease: EASE_OUT, delay: introDelay + from }}
       >
-        {ch}
+        {text}
       </motion.div>
-    ));
+    ) : (
+      Array.from(text).map((ch, i) => (
+        <motion.div
+          key={i}
+          className="inline-block whitespace-pre"
+          initial={{ y: "105%" }}
+          animate={{ y: "0%" }}
+          transition={{ duration: 0.6, ease: EASE_OUT, delay: introDelay + from + i * step }}
+        >
+          {ch}
+        </motion.div>
+      ))
+    );
 
   return (
     <section ref={track} aria-label="Hero" className="sticky top-0 z-[-1] h-svh bg-deep text-deep-foreground">
@@ -266,17 +279,28 @@ const HeroArchPoster = ({
                   <div aria-hidden="true">
                     {words.flatMap((word, wi) => [
                       <div key={wi} className="inline-block overflow-hidden whitespace-nowrap -mt-[0.3em] pt-[0.3em] pb-[0.04em] align-top">
-                        {Array.from(word).map((ch, ci) => (
+                        {hasRtl(word) ? (
                           <motion.div
-                            key={ci}
                             className="inline-block whitespace-pre"
                             initial={reduce ? false : { y: "120%" }}
                             animate={{ y: "0%" }}
-                            transition={{ duration: 0.7, ease: EASE_OUT, delay: start + (offsets[wi] + ci) * 0.025 }}
+                            transition={{ duration: 0.7, ease: EASE_OUT, delay: start + wi * 0.08 }}
                           >
-                            {ch}
+                            {word}
                           </motion.div>
-                        ))}
+                        ) : (
+                          Array.from(word).map((ch, ci) => (
+                            <motion.div
+                              key={ci}
+                              className="inline-block whitespace-pre"
+                              initial={reduce ? false : { y: "120%" }}
+                              animate={{ y: "0%" }}
+                              transition={{ duration: 0.7, ease: EASE_OUT, delay: start + (offsets[wi] + ci) * 0.025 }}
+                            >
+                              {ch}
+                            </motion.div>
+                          ))
+                        )}
                       </div>,
                       wi < words.length - 1 ? " " : null,
                     ])}
